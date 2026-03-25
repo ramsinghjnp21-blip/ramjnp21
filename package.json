@@ -1,0 +1,17 @@
+{
+  "name": "urban-threads-demo-store",
+  "version": "1.0.0",
+  "description": "Simple static demo e-commerce website for men and women clothing.",
+  "scripts": {
+    "start": "npx live-server ."
+  },
+  "keywords": [
+    "ecommerce",
+    "clothing",
+    "demo",
+    "static"
+  ],
+  "author": "",
+  "license": "MIT"
+}
+

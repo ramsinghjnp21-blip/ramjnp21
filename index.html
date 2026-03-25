@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RAMJNP Coloring &amp; Water Profing - Surat</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <div class="logo-lockup">
+          <div class="logo-mark">R</div>
+          <div class="logo-text">
+            <div class="logo-title">RAMJNP COLORING AND WATER PROFING</div>
+            <div class="logo-subtitle">Premium Painting &amp; Waterproofing in Surat</div>
+          </div>
+        </div>
+        <div class="header-right">
+          <nav class="main-nav" aria-label="Main">
+            <a href="#services">Services</a>
+            <a href="#quote">Estimate</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+          </nav>
+          <div class="header-profile">
+            <span class="header-name">Ramsingh</span>
+            <img
+              src="images/ramsingh-photo.png"
+              alt="Ramsingh"
+              class="header-photo"
+              width="80"
+              height="80"
+              loading="eager"
+            />
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div class="hero-content">
+            <h1>Make Your Home Shine in Surat</h1>
+            <p>
+              Professional house and building painting, plus long–lasting waterproofing for terraces,
+              bathrooms, and exterior walls. On‑time work, clean finish, and transparent pricing.
+            </p>
+            <div class="hero-cta">
+              <a href="tel:8707275790" class="btn primary">Call for Site Visit</a>
+              <a href="#quote" class="btn ghost">Get estimate quote</a>
+            </div>
+            <div class="hero-meta">
+              <span>✔ Trusted local contractor in Surat</span>
+              <span>✔ Premium paints &amp; waterproofing materials</span>
+            </div>
+          </div>
+          <div class="hero-card">
+            <div class="hero-card-header">Quick Contact</div>
+            <div class="hero-card-body">
+              <div class="contact-line">
+                <span>Call:</span>
+                <a href="tel:8707275790">+91 87072 75790</a>
+              </div>
+              <div class="contact-line">
+                <span>Email:</span>
+                <a href="mailto:ramjnp21@gmail.com">ramjnp21@gmail.com</a>
+              </div>
+              <p class="small">
+                Share your building / flat details and we will schedule a visit and free quotation.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section id="services" class="section">
+          <h2>Our Services in Surat</h2>
+          <div class="cards-grid">
+            <article class="service-card">
+              <h3>Interior &amp; Exterior Painting</h3>
+              <p>
+                Smooth finish painting for flats, bungalows, and commercial buildings using
+                high‑quality paints that last longer and look premium.
+              </p>
+            </article>
+            <article class="service-card">
+              <h3>Waterproofing Solutions</h3>
+              <p>
+                Terrace, bathroom, and wall waterproofing to stop leakage and seepage, using
+                professional chemicals and proper surface treatment.
+              </p>
+            </article>
+            <article class="service-card">
+              <h3>Colour Consultancy</h3>
+              <p>
+                Help in choosing the right modern colour combinations so your home looks elegant and
+                fresh for years.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section id="quote" class="section pricing-section">
+          <h2>Estimate Quote Tool</h2>
+          <p class="section-intro">
+            Select what you need, enter areas in square feet, and generate a clear estimated quote.
+            Final price is confirmed after a site visit in Surat.
+          </p>
+          <div class="quote-tool-layout">
+            <div class="quote-form-card">
+              <h3 class="quote-form-title">Build your estimate</h3>
+              <p class="rate-line quote-rates">
+                Reference rates: <strong>₹19</strong>/sq. ft. painting ·
+                <strong>₹21</strong>/sq. ft. waterproofing
+              </p>
+
+              <label for="quoteName">Your name <span class="optional">(optional)</span></label>
+              <input
+                type="text"
+                id="quoteName"
+                class="input"
+                placeholder="e.g. Rajeshbhai"
+                autocomplete="name"
+              />
+
+              <fieldset class="quote-fieldset">
+                <legend>What work do you need?</legend>
+                <label class="quote-check">
+                  <input type="checkbox" id="needPaint" checked />
+                  <span>Painting</span>
+                </label>
+                <label class="quote-check">
+                  <input type="checkbox" id="needWater" />
+                  <span>Waterproofing</span>
+                </label>
+              </fieldset>
+
+              <div class="quote-area-group" id="paintAreaGroup">
+                <label for="quotePaintArea">Painting area (sq. ft.)</label>
+                <input
+                  type="number"
+                  id="quotePaintArea"
+                  class="input"
+                  min="0"
+                  step="1"
+                  placeholder="e.g. 1200"
+                />
+              </div>
+
+              <div class="quote-area-group quote-area-hidden" id="waterAreaGroup">
+                <label for="quoteWaterArea">Waterproofing area (sq. ft.)</label>
+                <input
+                  type="number"
+                  id="quoteWaterArea"
+                  class="input"
+                  min="0"
+                  step="1"
+                  placeholder="e.g. 800"
+                />
+              </div>
+
+              <button type="button" id="generateQuoteBtn" class="btn secondary quote-generate-btn">
+                Generate estimate quote
+              </button>
+            </div>
+
+            <div class="quote-result-card">
+              <div class="quote-result-header">
+                <h3>Your estimated quote</h3>
+                <button type="button" id="copyQuoteBtn" class="btn ghost btn-small" disabled>
+                  Copy quote
+                </button>
+              </div>
+              <div class="quote-output" id="quoteOutput" aria-live="polite">
+                <p class="quote-placeholder">
+                  Fill the form and click &quot;Generate estimate quote&quot; to see your estimate
+                  here. You can copy and share it or call us to confirm.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="gallery" class="section gallery-section">
+          <h2>Recent Painting &amp; Waterproofing Work</h2>
+          <p class="section-intro">
+            Some example images of the kind of finish and work quality you can expect for your home
+            or building.
+          </p>
+          <div class="gallery-grid">
+            <figure class="gallery-item gallery-item-featured">
+              <img
+                src="images/gallery-ram-colour.png"
+                alt="Colourful painted buildings — professional exterior painting"
+                loading="lazy"
+              />
+            </figure>
+            <figure class="gallery-item">
+              <img
+                src="https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?auto=compress&cs=tinysrgb&w=800"
+                alt="Brightly painted living room interior"
+                loading="lazy"
+              />
+            </figure>
+            <figure class="gallery-item">
+              <img
+                src="https://images.pexels.com/photos/6474470/pexels-photo-6474470.jpeg?auto=compress&cs=tinysrgb&w=800"
+                alt="Worker applying waterproofing coating on terrace"
+                loading="lazy"
+              />
+            </figure>
+            <figure class="gallery-item">
+              <img
+                src="https://images.pexels.com/photos/1571463/pexels-photo-1571463.jpeg?auto=compress&cs=tinysrgb&w=800"
+                alt="Colourful apartment building exterior"
+                loading="lazy"
+              />
+            </figure>
+          </div>
+        </section>
+
+        <section id="contact" class="section contact-section">
+          <h2>Contact &amp; Booking</h2>
+          <div class="contact-grid">
+            <div class="contact-card">
+              <h3>Call or Email for Meeting</h3>
+              <p>
+                Share your address and approximate square feet. We will visit your site in Surat,
+                understand your requirement, and give a clear quotation.
+              </p>
+              <ul class="contact-list">
+                <li><strong>Phone:</strong> <a href="tel:8707275790">+91 87072 75790</a></li>
+                <li>
+                  <strong>Email:</strong>
+                  <a href="mailto:ramjnp21@gmail.com">ramjnp21@gmail.com</a>
+                </li>
+              </ul>
+              <div class="contact-actions">
+                <a href="tel:8707275790" class="btn primary">Call Now</a>
+                <a href="mailto:ramjnp21@gmail.com?subject=Painting%20or%20Waterproofing%20Work"
+                  class="btn ghost"
+                >
+                  Email Details
+                </a>
+              </div>
+            </div>
+
+            <div class="founder-card">
+              <h3>Founder</h3>
+              <p class="founder-name">PRAVIN YADAV</p>
+              <p>
+                Founder of RAMJNP painting and water profing company. Dedicated to delivering
+                quality finish, neat work, and honest pricing for every customer in Surat city.
+              </p>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <section class="thank-you-banner" aria-label="Thank you">
+        <div class="thank-you-inner">
+          <p class="thank-you-big">THANK YOU</p>
+          <p class="thank-you-script">for your visit</p>
+          <div class="thank-you-deco" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <span>© <span id="year"></span> RAMJNP COLORING AND WATER PROFING, Surat.</span>
+        <span>All rights reserved.</span>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+  </html>
+
